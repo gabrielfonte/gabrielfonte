@@ -6,7 +6,7 @@
 
 <h3>Hello guys! 👋🏼</h3> 
 
-My name is Gabriel and i'm an 24 year old programmer who loves Linux, AI, Backend and Embedded Systems.
+My name is Gabriel and i'm a programmer who loves Linux, Low Level Engineering and Embedded Systems.
   <br>
 </div>
 
