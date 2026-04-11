@@ -1,31 +1,50 @@
-# :bust_in_silhouette: About me
-
 <div>
   <img align="left" height="160px" src="profile/profile.jpeg" alt="Profile picture">
 
+  <h3>Hello there 👋🏼</h3>
 
-<h3>Hello guys! 👋🏼</h3> 
+  I'm Gabriel — a Software Engineer specialized in low-level systems, high-performance backend services, and embedded Linux environments.
 
-My name is Gabriel and i'm a programmer who loves Linux, Low Level Engineering and Embedded Systems.
-  <br>
+  My work focuses on building reliable and efficient systems, from hardware-adjacent software to scalable backend infrastructure, with a strong emphasis on performance, correctness, and maintainability.
+  <br><br>
 </div>
 
-:newspaper: Gratuated in Electrical Engineering (2017-2021)
+---
 
-:book: MBA in Software and Solutions Architecture (2023)
+## 🎓 Education
 
-# :secret: Programming Languages
+- 🎓 Bachelor's Degree in Electrical Engineering (2017–2021)  
+- 📘 MBA in Software & Solutions Architecture (2023)  
 
-- C - The first language i've learned, simple and powerful
-- C++ - C, but with OOP and some other good stuff
-- Rust - The most beloved language
-- Python - A simple language with plenty tools
+---
 
-# :wrench: Frameworks and Tools
+## 🔐 Programming Languages
 
-- LVGL (Graphics Library for Embedded Systems)
-- Buildroot (Tool for constructing your own linux distribution)
-- Yocto (Another more complex tool to construct your own linux distro)
-- Docker (A tool for creating containers, which makes the deployment easier eliminating dependecies)
-- Terraform (Tool for automate the deploymet of cloud infraestructure)
-- MongoDB and PostgreSQL
+- **Rust** — Primary language for building safe, concurrent, and high-performance systems  
+- **C / C++** — Systems programming, performance-critical components, and hardware interaction  
+- **TypeScript / JavaScript** — Backend services, tooling, and integrations  
+
+---
+
+## 🛠️ Core Technologies
+
+- **Systems & Embedded Linux** — Kernel-level interaction, system customization, and performance tuning  
+- **Rust / C / C++** — High-performance and low-level systems development  
+- **Infrastructure (Docker, Terraform)** — Reproducible environments and scalable cloud provisioning  
+- **Databases (PostgreSQL, MongoDB, SQLite)** — Data modeling for transactional and high-throughput systems  
+
+---
+
+## 🚀 Areas of Focus
+
+- High-performance and low-latency systems  
+- Backend services in Rust  
+- Embedded Linux and hardware-oriented development  
+- Distributed systems and cloud infrastructure  
+- Cryptocurrency infrastructure (trading systems, exchange integrations)  
+
+---
+
+## 📫 Contact
+
+Feel free to explore my work or get in touch.
