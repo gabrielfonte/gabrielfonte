@@ -9,8 +9,8 @@
 
 ## 🎓 Education
 - Master in Computer Science (2026-Now)
-- Bachelor's Degree in Electrical Engineering (2017–2021)  
 - MBA in Software & Solutions Architecture (2023)  
+- Bachelor's Degree in Electrical Engineering (2017–2021)  
 
 ---
 
