@@ -1,7 +1,7 @@
 <div>
   <h3>Hi there 👋🏼</h3>
 
-  I'm Gabriel — a Software Engineer specialized in low-level systems and embedded Linux environments. I have interest in the topic Embedded Systems, Low Level Engineering, Cryptocurrencies, Performant Backend Systems.
+  I'm Gabriel — a Software Engineer specialized in low-level systems and embedded Linux environments. I have interest in the topics Embedded Systems, Low Level Engineering, Cryptocurrencies, Performant Backend Systems.
 <br>
 </div>
 
@@ -15,15 +15,15 @@
 ---
 
 ## 🔐 Programming Languages
+- C / C++ (Primary language)
 - Rust
-- C / C++
 - TypeScript / JavaScript
 ---
 
 ## 🚀 Areas of Interest
-- High-performance and low-latency systems  
-- Backend services in Rust  
 - Embedded Software development (OBD, Microcontrollers, Microprocessors)
 - ARM architecture, RISC-V architecture
+- High-performance and low-latency systems  
+- Backend services in Rust or C++
 - Distributed systems and cloud infrastructure  
 - Cryptocurrencies (trading systems, exchange integrations)  
