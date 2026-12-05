@@ -15,7 +15,7 @@
 ---
 
 ## 🔐 Programming Languages
-- C / C++ (Primary language)
+- C++
 - Rust
 - TypeScript / JavaScript
 ---
