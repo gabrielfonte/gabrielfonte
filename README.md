@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  C++ · Rust · Linux · High-Performance Systems
+  C++ · Rust · Linux · Low-Level Systems
 </p>
 
 ---
@@ -16,8 +16,8 @@
 Software Engineer with a background in systems programming,
 embedded Linux, and software architecture.
 
-Interested in building efficient, reliable, and high-performance
-software using C++ and Rust.
+Interested in low-level software development, operating systems,
+and computer architecture, primarily using C++ and Rust.
 
 Currently pursuing a Master's degree in Computer Science.
 
@@ -30,7 +30,7 @@ Currently pursuing a Master's degree in Computer Science.
 ## Technical Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,ts,linux,cmake,docker,kubernetes,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,ts,linux,cmake,docker,kubernetes,git&theme=dark" alt="Technical Stack" />
 </p>
 
 ## Technical Background
@@ -43,9 +43,9 @@ Currently pursuing a Master's degree in Computer Science.
 
 ## Areas of Interest
 
-- Systems Programming and Operating Systems
+- Operating Systems and Low-Level Software
 - Computer Architecture
-- High-Performance and Low-Latency Software
+- High-Performance and Low-Latency Systems
 - Concurrency and Parallel Computing
 - Distributed Systems
 
@@ -54,10 +54,10 @@ Currently pursuing a Master's degree in Computer Science.
 ## GitHub Activity
 
 <div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielfonte&theme=transparent" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=transparent" alt="GitHub Activity" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielfonte&theme=transparent" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielfonte&theme=transparent" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=transparent" alt="Programming Languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=transparent" alt="GitHub Statistics" />
 </div>
