@@ -1,42 +1,47 @@
 
-# Hi there 👋🏼
+<h1 align="center">Gabriel Fonte</h1>
 
-I'm Gabriel — a Software Engineer with a background in systems programming, embedded Linux, and software architecture.
+<p align="center">
+  <strong>Systems Software Engineer</strong>
+</p>
 
-I'm particularly interested in building efficient, reliable, and high-performance software using C++ and Rust, with a focus on understanding how software interacts with operating systems and hardware.
-
-Currently pursuing a Master's degree in Computer Science and deepening my knowledge of computer systems, operating system internals, concurrency, and performance engineering.
+<p align="center">
+  C++ · Rust · Linux · High-Performance Systems
+</p>
 
 ---
 
-## 🎓 Education
+## About
 
-- Master's Degree in Computer Science (2026–Present)
+Software Engineer with a background in systems programming,
+embedded Linux, and software architecture.
+
+Interested in building efficient, reliable, and high-performance
+software using C++ and Rust.
+
+Currently pursuing a Master's degree in Computer Science.
+
+## Education
+
+- M.Sc. in Computer Science (2026–Present)
 - MBA in Software & Solutions Architecture (2023)
-- Bachelor's Degree in Electrical Engineering (2017–2021)
+- B.Sc. in Electrical Engineering (2017–2021)
 
----
+## Technical Stack
 
-## 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,ts,linux,cmake,docker,kubernetes,git&theme=dark" />
+</p>
 
-- C / C++
-- Rust
-- TypeScript / JavaScript
-
----
-
-## 🛠️ Technical Background
+## Technical Background
 
 - Systems Programming
 - Embedded Linux and Native Software Development
 - ARM-based Platforms and Device Drivers
 - Cross-compilation and Build Systems
 - Software Architecture
-- Containerization and Cloud Infrastructure
 
----
-
-## 🚀 Areas of Interest
+## Areas of Interest
 
 - Systems Programming and Operating Systems
 - Computer Architecture
@@ -44,3 +49,15 @@ Currently pursuing a Master's degree in Computer Science and deepening my knowle
 - Concurrency and Parallel Computing
 - Distributed Systems
 
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielfonte&theme=transparent" />
+</div>
+
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielfonte&theme=transparent" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielfonte&theme=transparent" />
+</div>
