@@ -1,29 +1,46 @@
-<div>
-  <h3>Hi there 👋🏼</h3>
 
-  I'm Gabriel — a Software Engineer specialized in low-level systems and embedded Linux environments. I have interest in the topics Embedded Systems, Low Level Engineering, Cryptocurrencies, Performant Backend Systems.
-<br>
-</div>
+# Hi there 👋🏼
+
+I'm Gabriel — a Software Engineer with a background in systems programming, embedded Linux, and software architecture.
+
+I'm particularly interested in building efficient, reliable, and high-performance software using C++ and Rust, with a focus on understanding how software interacts with operating systems and hardware.
+
+Currently pursuing a Master's degree in Computer Science and deepening my knowledge of computer systems, operating system internals, concurrency, and performance engineering.
 
 ---
 
 ## 🎓 Education
-- Master in Computer Science (2026-Now)
-- MBA in Software & Solutions Architecture (2023)  
-- Bachelor's Degree in Electrical Engineering (2017–2021)  
+
+- Master's Degree in Computer Science (2026–Present)
+- MBA in Software & Solutions Architecture (2023)
+- Bachelor's Degree in Electrical Engineering (2017–2021)
 
 ---
 
-## 🔐 Programming Languages
-- C++
+## 💻 Programming Languages
+
+- C / C++
 - Rust
 - TypeScript / JavaScript
+
+---
+
+## 🛠️ Technical Background
+
+- Systems Programming
+- Embedded Linux and Native Software Development
+- ARM-based Platforms and Device Drivers
+- Cross-compilation and Build Systems
+- Software Architecture
+- Containerization and Cloud Infrastructure
+
 ---
 
 ## 🚀 Areas of Interest
-- Embedded Software development (OBD, Microcontrollers, Microprocessors)
-- ARM architecture, RISC-V architecture
-- High-performance and low-latency systems  
-- Backend services in Rust or C++
-- Distributed systems and cloud infrastructure  
-- Cryptocurrencies (trading systems, exchange integrations)  
+
+- Systems Programming and Operating Systems
+- Computer Architecture
+- High-Performance and Low-Latency Software
+- Concurrency and Parallel Computing
+- Distributed Systems
+
